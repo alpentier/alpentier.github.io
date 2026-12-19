@@ -1,3 +1,26 @@
 url: "https://david.sampson.id.au"
 plugins:
   - jekyll-sitemap
+
+# Keep pages marked noindex out of the generated sitemap.
+defaults:
+  - scope:
+      path: "links.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "site.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "wedding/index.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "wedding/before.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "wedding/christening.html"
+    values:
+      sitemap: false
