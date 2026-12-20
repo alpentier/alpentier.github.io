@@ -1,6 +1,7 @@
 url: "https://david.sampson.id.au"
 plugins:
   - jekyll-sitemap
+  - jekyll-redirect-from
 
 # Keep pages marked noindex out of the generated sitemap.
 defaults:
